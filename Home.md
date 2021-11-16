@@ -4,5 +4,6 @@ The base idea is to have two main modules:
 2. [STP](https://github.com/unipi-smartapp-2021/planning/wiki/STP): This module will be responsible for finding the most efficient way to correct the current state of the car w.r.t. the plan and send to the execution team the commands on how to do it.
 
 The whole Planning module will be modeled as follows:
-[Planning Architecture](https://i.imgur.com/GebrvYB.png)
-and it will be implemented in Ros modules. Communication will be achieved using Ros Topics, Ros Services, and Ros Parameters servers. All the communications will be processed through the KB, even the data from the Sensors. This solution was chosen in order to preserve a single copy of the data that is valid for the whole system, in order to avoid duplicate inconsistent data. 
+![Planning Architecture](https://i.imgur.com/GebrvYB.png)
+
+This module will be implemented in Ros. Communication will be achieved using Ros Topics, Ros Services, and Ros Parameters servers. All the communications will be processed through the KB, even the data from the Sensors. This solution was chosen in order to preserve a single copy of the data that is valid for the whole system, in order to avoid duplicate inconsistent data. 
