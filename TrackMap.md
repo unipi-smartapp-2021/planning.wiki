@@ -1,13 +1,13 @@
 A TrackMap object represents a track employing a list of left and right cones. 
 
-### Parameters of the constructor:
+## Parameters of the constructor
 - **left_cones**: list of left cones. The left is with respect to the car perspective. Thus left cones may be either yellow or blue cones.  
 - **right_cones**: list of right cones. The right is with respect to the car perspective. Thus right cones may be either yellow or blue cones.
 - ******car_position******: position of the car inside the track. 
 
 All the coordinates of all the attributes should be based on the same coordinate system. Notice that all these parameters are optional and can be updated later.
 
-### Methods:
+## Methods
 - `force_inside_track(point)`: returns a new point that is certainly inside the track. If the input is already on track, the method doesn't do anything. Otherwise, it will try to find a new point that is inside the track and returns it.
 - `get_nearest_left_cone(position)`: returns the index of the closes element to **position** among the left cones.
 - `get_nearest_right_cone(position)`: returns the index of the closes element to **position** among the right cones.
