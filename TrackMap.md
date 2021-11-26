@@ -9,12 +9,12 @@ All the coordinates of all the attributes should be based on the same coordinate
 
 ## Methods
 - `force_inside_track(point)`: returns a new point that is certainly inside the track. If the input is already on track, the method doesn't do anything. Otherwise, it will try to find a new point that is inside the track and returns it.
-- `get_nearest_left_cone(position)`: returns the index of the closes element to **position** among the left cones.
-- `get_nearest_right_cone(position)`: returns the index of the closes element to **position** among the right cones.
+- `get_nearest_left_cone(position)`: returns the index of the closest element to **position** among the left cones.
+- `get_nearest_right_cone(position)`: returns the index of the closest element to **position** among the right cones.
 - `get_track_width()`: returns the track width.
 - `get_left_cones()`: returns the list of left cones in the track map.
 - `get_right_cones()`: returns the list of right cones in the track map.
-- `load_track(file_path)`: loads the track serialized as a JSON file. Used to load a track created using the graphic tool.
+- `load_track(file_path)`: loads the track serialized as a JSON file. Used to load a track created using the graphical tool.
 - `set_car_position(position)`: sets the position of the car in the track map.
 - `get_car_position(position)`: returns the position of the car in the track map.
 - `show()`: shows the track map using a scatter plot.
