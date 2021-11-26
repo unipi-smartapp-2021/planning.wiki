@@ -1,0 +1,15 @@
+A Trajectory object represent the desired plan of the car
+
+## Parameters of the constructor
+- **distance_fun**: distance function used to compute the distance between car and cones (By default is the Euclidean distance)  
+- **trajectory**: list of Planstep object used to represent the trajectory plan (During initialization is set to the empty list)
+- ******parameters******: parameters object, which contains all car and track parameters.
+
+All the coordinates in the trajectory positions should be based on the same coordinate system. Notice that all these parameters are optional and can be updated later.
+
+## Methods
+- `get_trajectory()`: returns the trajectory, which should contains the desired plan for the race.
+- `set_trajectory(new_trajectory)`: returns **position** 
+- `compute_middle_trajectory(track_map)`: compute the trajectory plan with the objective to stay always in the middle
+
+
