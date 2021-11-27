@@ -11,5 +11,6 @@ All the coordinates in the trajectory positions should be based on the same coor
 - `get_trajectory()`: returns the trajectory, which should contains the desired plan for the race.
 - `set_trajectory(new_trajectory)`: returns **position** 
 - `compute_middle_trajectory(track_map)`: compute the trajectory plan with the objective to stay always in the middle
-
-
+- `compute_velocities()`: compute the velocities of all trajectory positions of the plan
+- `compute_time()`: compute the time required to attuate the plan 
+The methods explained here are only the public methods, for private methods, which helps public methods, look at the documentation comments in the source code 
