@@ -8,7 +8,10 @@ A TrackMap object represents a track employing a list of left and right cones.
 All the coordinates of all the attributes should be based on the same coordinate system. Notice that all these parameters are optional and can be updated later.
 
 ## Methods
-- `force_inside_track(point)`: returns a new point that is certainly inside the track. If the input is already on track, the method doesn't do anything. Otherwise, it will try to find a new point that is inside the track and returns it.
+- `is_line_inside_track(curr_pos, next_pos)`: returns whether the line connecting the two positions is inside the track map
+- `is_point_in_path(x, y, poly)`: returns whether the point (x,y) is inside the polygon 'poly' defined as a list of vertices
+- `is_point_inside_track(point)`: returns whether the point is inside the track map
+- `force_point_inside_track(point, project_line)` returns a new point that is certainly inside the track. If the input is already on track, the method doesn't do anything. Otherwise, it will try to find a new point that is inside the track and returns it.
 - `get_nearest_left_cone(position)`: returns the index of the closest element to **position** among the left cones.
 - `get_nearest_right_cone(position)`: returns the index of the closest element to **position** among the right cones.
 - `get_track_width()`: returns the track width.
