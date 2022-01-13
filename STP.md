@@ -2,4 +2,4 @@ The **S**hort **T**erm **P**lanning is a core module of the planning component. 
 
 The module is composed of two main files:
 - [ROS_Stp.py](https://github.com/unipi-smartapp-2021/planning/wiki/ROS_Stp.py), the bridge between ROS and the main core module of the planner
-- Stp.py, the core of the module that implements the driving mechanism.
+- [Stp.py](https://github.com/unipi-smartapp-2021/planning/wiki/Stp.py), the core of the module that implements the driving mechanism.
